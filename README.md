@@ -65,11 +65,11 @@ Esto evita condiciones de carrera.
 
 ### Modo normal:
 
-    python main.py
+    python Ejercicio3.py
 
 ### Modo demo (sin pedir input):
 
-    python main.py --demo
+    python Ejercicio3.py --demo
 
 ------------------------------------------------------------------------
 
